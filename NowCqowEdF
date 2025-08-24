@@ -1,0 +1,7 @@
+import random
+
+pokemon = ["Pikachu", "Bulbasaur", "Charmander", "Squirtle", "Jigglypuff", "Eevee"]
+random.shuffle(pokemon)
+
+for i in range(len(pokemon)):
+    print(f"{i+1}. {pokemon[i]}")
